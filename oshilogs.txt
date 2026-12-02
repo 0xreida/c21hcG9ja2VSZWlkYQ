@@ -12,65 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Reida =====
-[1]Reida       |16:29:34 | 30-11-2026| login OK @zreidaa | score=3680 rank=2139
-[1]Reida       |16:29:34 | 30-11-2026| serverTime=2026-11-30T16:29:34.000Z local=2026-11-30T16:29:34.952Z
+[1]Reida       |23:24:17 | 01-12-2026| login OK @zreidaa | score=3850 rank=1995
+[1]Reida       |23:24:17 | 01-12-2026| serverTime=2026-12-01T23:24:16.000Z local=2026-12-01T23:24:17.013Z
 --> [1]Reida menjalankan: Claim Daily
-[1]Reida       |16:29:36 | 30-11-2026| daily: OK +10 poin score=3690
---> [1]Reida menjalankan: Auto All Tasks (16 pending)
-[1]Reida       |16:29:37 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439521187043184
-[1]Reida       |16:29:37 | 30-11-2026| delay 10s...
-[1]Reida       |16:29:48 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439391365170717
-[1]Reida       |16:29:48 | 30-11-2026| delay 10s...
-[1]Reida       |16:29:59 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439559623769480
-[1]Reida       |16:29:59 | 30-11-2026| delay 10s...
-[1]Reida       |16:30:12 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439720139003655
-[1]Reida       |16:30:12 | 30-11-2026| delay 10s...
-[1]Reida       |16:30:24 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439640422876692
-[1]Reida       |16:30:24 | 30-11-2026| delay 10s...
-[1]Reida       |16:30:35 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439746638533941
-[1]Reida       |16:30:35 | 30-11-2026| delay 10s...
-[1]Reida       |16:30:47 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439863050631630
-[1]Reida       |16:30:47 | 30-11-2026| delay 10s...
-[1]Reida       |16:30:58 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439801404621322
-[1]Reida       |16:30:58 | 30-11-2026| delay 10s...
-[1]Reida       |16:31:10 | 30-11-2026| [9/16] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439925409299782
-[1]Reida       |16:31:10 | 30-11-2026| delay 10s...
-[1]Reida       |16:31:21 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439990305704518
-[1]Reida       |16:31:21 | 30-11-2026| delay 10s...
-[1]Reida       |16:31:33 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439854449342938
-[1]Reida       |16:31:33 | 30-11-2026| delay 10s...
-[1]Reida       |16:31:44 | 30-11-2026| [12/16] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127440107797564865
-[1]Reida       |16:31:44 | 30-11-2026| delay 10s...
-[1]Reida       |16:31:56 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127439871516035004
-[1]Reida       |16:31:56 | 30-11-2026| delay 10s...
-[1]Reida       |16:32:08 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127440099816358033
-[1]Reida       |16:32:08 | 30-11-2026| delay 10s...
-[1]Reida       |16:32:20 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127440279136154773
-[1]Reida       |16:32:20 | 30-11-2026| delay 10s...
-[1]Reida       |16:32:31 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/zreidaa/status/2127440341857293768
-[1]Reida       |16:32:31 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Reida       |16:32:31 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/zreidaa/status/2127440358950146619
+[1]Reida       |23:24:18 | 01-12-2026| daily: OK +10 poin score=3860
+--> [1]Reida menjalankan: Auto All Tasks (4 pending)
+[1]Reida       |23:24:19 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zreidaa/status/2127906304375979623
+[1]Reida       |23:24:19 | 01-12-2026| delay 10s...
+[1]Reida       |23:24:30 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zreidaa/status/2127906086746647691
+[1]Reida       |23:24:30 | 01-12-2026| delay 10s...
+[1]Reida       |23:24:42 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zreidaa/status/2127906410467174634
+[1]Reida       |23:24:42 | 01-12-2026| delay 10s...
+[1]Reida       |23:24:53 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/zreidaa/status/2127906299319052384
+[1]Reida       |23:24:53 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Reida       |23:24:54 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/zreidaa/status/2127906299863067018
 --> [1]Reida menjalankan: Watch Anime
-[1]Reida       |16:32:32 | 30-11-2026| watch: semua video sudah completed
+[1]Reida       |23:24:54 | 01-12-2026| watch: semua video sudah completed
 --> [1]Reida menjalankan: Read Article
-[1]Reida       |16:32:33 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Reida       |16:32:34 | 30-11-2026| mint eligibility: {"userId":"1748184914590343168","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zreidaa","status":"submitted","revision":"3f0c3f62-f112-42c5-afe9-035339f6e795",
-[1]Reida       |16:32:34 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Reida       |23:24:54 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Reida       |23:24:55 | 01-12-2026| mint eligibility: {"userId":"1748184914590343168","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zreidaa","status":"submitted","revision":"3f0c3f62-f112-42c5-afe9-035339f6e795",
+[1]Reida       |23:24:55 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Reida menjalankan: Quiz Anime
 --> [1]Reida menjalankan: Music Missions (realtime, bisa lama!)
-[1]Reida       |16:32:35 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Reida       |16:32:35 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Reida       |16:32:35 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Reida       |16:32:35 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Reida       |23:24:56 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Reida       |23:24:56 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Reida       |23:24:56 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Reida       |23:24:56 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Reida menjalankan: Claim Missions
-[1]Reida       |16:32:36 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Reida       |16:32:36 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Reida       |16:32:36 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Reida       |23:24:57 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Reida       |23:24:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Reida       |23:24:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Reida menjalankan: Check Eligibility
 
 --- eligibility [1]Reida ---
-  @zreidaa | score=3680 rank=2139
-  tasks    [####----------------] 4/20
+  @zreidaa | score=3850 rank=1995
+  tasks    [################----] 18/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -81,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Reida menjalankan: Read Manga
-[1]Reida       |16:32:38 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Reida       |23:24:59 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Reida menjalankan: Get Gift
-[1]Reida       |16:32:39 | 30-11-2026| gift: 3/12 belum diterima
-[1]Reida       |16:32:40 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Reida       |16:32:42 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Reida       |16:32:45 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |23:25:00 | 01-12-2026| gift: 3/12 belum diterima
+[1]Reida       |23:25:01 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |23:25:03 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |23:25:06 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Reida menjalankan: Setup Profile
-[1]Reida       |16:32:47 | 30-11-2026| profile: bio="https://x.com/zreidaa" fav=amato rewardAt=1791706212
-[1]Reida       |16:32:47 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Reida       |23:25:08 | 01-12-2026| profile: bio="https://x.com/zreidaa" fav=amato rewardAt=1791706212
+[1]Reida       |23:25:08 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Reida menjalankan: Bind Wallet
-[1]Reida       |16:32:48 | 30-11-2026| wallet: sudah terikat EyjaGqS4LR... (solana)
+[1]Reida       |23:25:09 | 01-12-2026| wallet: sudah terikat EyjaGqS4LR... (solana)
 
 == RINGKASAN ==
-- Reida: daily=claimed | tasks OK 17/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Reida: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
