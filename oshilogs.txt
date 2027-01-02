@@ -12,38 +12,38 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Reida =====
-[1]Reida       |08:00:03 | 01-01-2027| login OK @zreidaa | score=5270 rank=714
-[1]Reida       |08:00:03 | 01-01-2027| serverTime=2027-01-01T08:00:02.000Z local=2027-01-01T08:00:03.757Z
+[1]Reida       |07:38:31 | 02-01-2027| login OK @zreidaa | score=5310 rank=695
+[1]Reida       |07:38:31 | 02-01-2027| serverTime=2027-01-02T07:38:31.000Z local=2027-01-02T07:38:31.617Z
 --> [1]Reida menjalankan: Claim Daily
-[1]Reida       |08:00:06 | 01-01-2027| daily: OK +10 poin score=5280
+[1]Reida       |07:38:33 | 02-01-2027| daily: OK +10 poin score=5320
 --> [1]Reida menjalankan: Auto All Tasks (3 pending)
-[1]Reida       |08:00:08 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/zreidaa/status/2138907665303628689
-[1]Reida       |08:00:08 | 01-01-2027| delay 10s...
-[1]Reida       |08:00:20 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/zreidaa/status/2138907525215927407
-[1]Reida       |08:00:20 | 01-01-2027| delay 10s...
-[1]Reida       |08:00:32 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/zreidaa/status/2138907709085684191
-[1]Reida       |08:00:32 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Reida       |08:00:33 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/zreidaa/status/2138907802649618116
+[1]Reida       |07:38:34 | 02-01-2027| [1/3] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/zreidaa/status/2139264795556697652
+[1]Reida       |07:38:34 | 02-01-2027| delay 10s...
+[1]Reida       |07:38:46 | 02-01-2027| [2/3] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/zreidaa/status/2139264734903490741
+[1]Reida       |07:38:46 | 02-01-2027| delay 10s...
+[1]Reida       |07:38:57 | 02-01-2027| [3/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/zreidaa/status/2139264682953086279
+[1]Reida       |07:38:57 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Reida       |07:38:59 | 02-01-2027| [1/1] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139170230232654 | proof=https://x.com/zreidaa/status/2139264873391880692
 --> [1]Reida menjalankan: Watch Anime
-[1]Reida       |08:00:34 | 01-01-2027| watch: semua video sudah completed
+[1]Reida       |07:38:59 | 02-01-2027| watch: semua video sudah completed
 --> [1]Reida menjalankan: Read Article
-[1]Reida       |08:00:34 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Reida       |08:00:35 | 01-01-2027| mint eligibility: {"userId":"1748184914590343168","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zreidaa","status":"submitted","revision":"3f0c3f62-f112-42c5-afe9-035339f6e795",
-[1]Reida       |08:00:35 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Reida       |07:38:59 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Reida       |07:39:00 | 02-01-2027| mint eligibility: {"userId":"1748184914590343168","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zreidaa","status":"submitted","revision":"3f0c3f62-f112-42c5-afe9-035339f6e795",
+[1]Reida       |07:39:00 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Reida menjalankan: Quiz Anime
 --> [1]Reida menjalankan: Music Missions (realtime, bisa lama!)
-[1]Reida       |08:00:36 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Reida       |08:00:37 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Reida       |08:00:37 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Reida       |08:00:37 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Reida       |07:39:01 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Reida       |07:39:02 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Reida       |07:39:02 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Reida       |07:39:02 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Reida menjalankan: Claim Missions
-[1]Reida       |08:00:37 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Reida       |08:00:37 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Reida       |08:00:37 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Reida       |07:39:02 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Reida       |07:39:02 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Reida       |07:39:02 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Reida menjalankan: Check Eligibility
 
 --- eligibility [1]Reida ---
-  @zreidaa | score=5270 rank=714
+  @zreidaa | score=5310 rank=695
   tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Reida menjalankan: Read Manga
-[1]Reida       |08:00:39 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Reida       |07:39:04 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Reida menjalankan: Get Gift
-[1]Reida       |08:00:41 | 01-01-2027| gift: 3/12 belum diterima
-[1]Reida       |08:00:42 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Reida       |08:00:44 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Reida       |08:00:47 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |07:39:06 | 02-01-2027| gift: 3/12 belum diterima
+[1]Reida       |07:39:07 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |07:39:09 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Reida       |07:39:12 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Reida menjalankan: Setup Profile
-[1]Reida       |08:00:49 | 01-01-2027| profile: bio="https://x.com/zreidaa" fav=amato rewardAt=1791706212
-[1]Reida       |08:00:49 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Reida       |07:39:14 | 02-01-2027| profile: bio="https://x.com/zreidaa" fav=amato rewardAt=1791706212
+[1]Reida       |07:39:14 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Reida menjalankan: Bind Wallet
-[1]Reida       |08:00:50 | 01-01-2027| wallet: sudah terikat EyjaGqS4LR... (solana)
+[1]Reida       |07:39:15 | 02-01-2027| wallet: sudah terikat EyjaGqS4LR... (solana)
 
 == RINGKASAN ==
 - Reida: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
